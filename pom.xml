@@ -27,7 +27,7 @@
     <streamsets.version>3.17.0</streamsets.version>
     <slf4j.version>1.7.7</slf4j.version>
     <junit.version>4.12</junit.version>
-    <activemq.version>5.15.7</activemq.version>
+    <activemq.version>5.19.8</activemq.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
 
